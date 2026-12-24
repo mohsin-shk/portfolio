@@ -9,7 +9,7 @@ export const personalInfo = {
   location: "Mumbai",
   email: "mohsin022520@gmail.com",
   phone: "+91 9321830576",
-  resume: "/Resume_Mohsin_Shaikh.pdf",
+  resume: "/Mohsin_Shaikh_Resume.pdf",
   social: {
     github: "https://github.com/mohsin-shk",
     linkedin: "https://www.linkedin.com/in/mohsin-shaikh2002/",
@@ -47,7 +47,7 @@ export const projects = [
     title: "Documind",
     description: "A full-stack AI-powered document analysis platform where users can upload documents and interact with them through a chat interface — asking questions, generating summaries, and comparing multiple documents. Built on a RAG pipeline using OpenAI embeddings and Pinecone for semantic retrieval, the platform grounds every AI response in the actual document content rather than hallucinated answers.",
     image: "/documind_2.png",
-    technologies: ["Open AI", "Pinecone", "Vector DB", "RAG","Langchain","Cloudinary","Node.js","React"],
+    technologies: ["Open AI", "Pinecone", "Vector DB", "RAG", "Langchain", "Cloudinary", "Node.js", "React"],
     liveUrl: "https://docu-mind-front-end-iota.vercel.app/",
     githubUrl: "https://github.com/mohsin-shk/DocuMind-BackEnd",
     featured: true
@@ -57,7 +57,7 @@ export const projects = [
     title: "VideoTube",
     description: "A full-stack YouTube like video streaming and video sharing platform with interactive features like comment,like, subscribe etc.",
     image: "/video_tube.png",
-    technologies: ["React", "Mongo DB", "Tailwind CSS", "API",'Express','Node.js'],
+    technologies: ["React", "Mongo DB", "Tailwind CSS", "API", 'Express', 'Node.js'],
     liveUrl: "",
     githubUrl: "https://github.com/mohsin-shk/videoTube-fe",
     featured: true
@@ -92,7 +92,7 @@ export const projects = [
     githubUrl: "https://github.com/mohsin-shk/Predict360",
     featured: false
   },
-  
+
   {
     id: 6,
     title: "Password Generator",
@@ -137,20 +137,35 @@ export const experience = [
     company: "Codedaddy Web Solutions",
     position: "Frontend Developer Intern",
     duration: "Jan 2024 - May 2024",
-    description: ["Built UI for a customer service platform (tickets & complaints) using React",
+    description: [
+      "Built UI for a customer service platform (tickets & complaints) MVP using React",
       "Managed state with Redux Toolkit for smoother data flow",
-      "Integrated APIs and improved overall user experience"],
-    technologies: ["React", "JavaScript", "Redux", "Mongoose"]
+      "Built responsive UI workflows for complaint submission, ticket management, and issue tracking."
+    ],
+    technologies: ["React", "JavaScript", "Redux"]
   },
   {
     company: "Falcrow Labs Inc",
     position: "Full Stack Developer",
-    duration: "Feb 2025 - Jan 2026",
-    description: ["Developed reusable, responsive UI components using React & Tailwind CSS, ensuring design consistency across application.",
-      "Applied frontend performance techniques including lazy loading, code-splitting, memoization, and useCallback.",
-      "Contributed to backend development by building RESTful APIs using Node.js, MongoDB, Mongoose ODM, and Express.js.",
-      "Integrated third-party services and APIs to extend application functionality.",
-      "Conducted code reviews to maintain clean architecture, readability, and best practices."],
+    duration: "Jan 2025 - Feb 2026",
+    description: ["Developed React and TypeScript features for a Solana staking and rewards platform, including user profiles, quests, and leaderboards.",
+      "Reduced initial load time by 30% by applying lazy loading and code splitting across the React frontend.",
+      "Built 20+ REST APIs with Node.js, Express.js, and MongoDB/Mongoose for users, quests, rewards, leaderboards, and linked social accounts.",
+      "Integrated Reown AppKit and Solana wallet adapters for wallet connectivity to support 40+ solana wallets within the application.",
+      "Built a reusable image-upload workflow with Multer and Cloudinary, shared across profile, banner, and platform assets."
+    ],
     technologies: ["React", "JavaScript", "TailwindCSS", "Redux", "Solana"]
+  },
+  {
+    company: "International Crops Research Institute for Semi-Arid Tropics (ICRISAT)",
+    position: "Full Stack Developer",
+    duration: "Sep 2026 - Present",
+    description: ["Developing a full-stack Crop Variety Management Platform using React, TypeScript, Tailwind CSS, Django REST Framework, and PostgreSQL to centralize agricultural research data and digitize legacy variety management workflows.",
+      "Collaborated with crop research experts to clean, deduplicate, validate, and structure 1,366 legacy variety records across 6 mandate crops, addressing inconsistent entries, missing metadata, and data quality issues.",
+      "Designed extensible relational data models using Django ORM for crop varieties, traits, and stress attributes, enabling crop-specific data management and flexible integration of additional crops and scientific parameters.",
+      "Implemented a structured variety submission and review lifecycle with transactional database operations, ensuring data consistency across submission, review, approval, publication, rejection, and correction workflows.",
+      "Developing role-based management interfaces and a public-facing research portal with variety discovery, data visualization, and comparison capabilities to support researchers, breeders, and agricultural stakeholders."
+    ],
+    technologies: ["TypeScript", "Python", "Django", "PostgreSQL"]
   }
 ];
